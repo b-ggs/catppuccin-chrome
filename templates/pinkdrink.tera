@@ -4,7 +4,7 @@ whiskers:
   matrix:
     - accent
   filename: "themes/pinkdrink/{{ accent }}/manifest.json"
-version: 5.0.0 # x-release-please-version
+version: 6.0.0 # x-release-please-version
 # Pinkdrink: a pink-tinted Mocha. Accents are taken from Mocha.
 pinkdrink:
   crust: { rgb: { r: 26, g: 16, b: 22 } }
