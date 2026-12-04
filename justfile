@@ -8,7 +8,9 @@ build: clean
   #!/usr/bin/env bash
   whiskers ./templates/chrome.tera
   whiskers ./templates/chrome-store.tera
-  for flavor in $(whiskers --list-flavors -o plain); do
+  whiskers ./templates/pinkdrink.tera
+  whiskers ./templates/pinkdrink-store.tera
+  for flavor in $(whiskers --list-flavors -o plain) pinkdrink; do
     mkdir -p "./themes/$flavor/google-store/images/"
     cp -r ./templates/images/* "./themes/$flavor/google-store/images/"
     for accent in $(whiskers --list-accents -o plain); do
@@ -20,7 +22,7 @@ build: clean
 zip: build
   #!/usr/bin/env bash
   mkdir releases
-  for flavor in $(whiskers --list-flavors -o plain); do
+  for flavor in $(whiskers --list-flavors -o plain) pinkdrink; do
     echo "zipping $flavor google-store"
     (cd "themes/$flavor/google-store" && zip -r "../../../releases/catppuccin-chrome-$flavor-google-store.zip" ".")
     for accent in $(whiskers --list-accents -o plain); do

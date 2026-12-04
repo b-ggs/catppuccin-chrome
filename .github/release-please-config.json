@@ -13,6 +13,14 @@
         {
           "path": "templates/chrome-store.tera",
           "type": "generic"
+        },
+        {
+          "path": "templates/pinkdrink.tera",
+          "type": "generic"
+        },
+        {
+          "path": "templates/pinkdrink-store.tera",
+          "type": "generic"
         }
       ]
     }

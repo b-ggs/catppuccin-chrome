@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Catppuccin Chrome Theme - Pinkdrink Lavender",
+  "description": "Soothing pastel theme for Google Chrome - Catppuccin Pinkdrink",
+  "version": "5.0.0",
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [26, 16, 22],
+      "frame_inactive": [26, 16, 22],
+      "frame_incognito": [90, 69, 81],
+      "frame_incognito_inactive": [90, 69, 81],
+      "bookmark_text": [244, 205, 233],
+      "tab_background_text": [134, 108, 125],
+      "tab_background_text_inactive": [112, 88, 103],
+      "tab_background_text_incognito": [244, 205, 233],
+      "tab_background_text_incognito_inactive": [134, 108, 125],
+      "tab_text": [244, 205, 233],
+      "toolbar": [53, 41, 57],
+      "toolbar_button_icon": [180, 190, 254],
+      "omnibox_text": [180, 190, 254],
+      "omnibox_background": [26, 16, 22],
+      "ntp_background": [26, 16, 22],
+      "ntp_link": [180, 190, 254],
+      "ntp_text": [244, 205, 233],
+      "button_background": [26, 16, 22]
+    }
+  }
+}
